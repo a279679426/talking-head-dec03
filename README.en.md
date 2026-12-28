@@ -1,17 +1,24 @@
-# talking-head-dec03
+# Talking-Head Edits · Three Timelines
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Remotion-based editing project for a talking-head video.**
+Compare alternate cuts of three talking-head recordings. Separate edit decisions, captions and overlays to see where continuity changes.
 
-Inspect the Remotion composition with user-supplied source assets.
+## Quick start
 
-## Getting started
+Install Remotion with Node.js and inspect the composition list. The timeline data is included. Source footage must be supplied separately.
 
-Install project dependencies and use its preview commands. Prepare your own media inputs.
+```sh
+npm install
+npm run studio
+```
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+Start with first and compare `first-v1` and `first-continuity`. Locate each cut in `edit/first.tsv`, then inspect the corresponding times in `public/data/first.captions.json`.
 
-## Project entry point
+## Usage notes
 
-[package.json](package.json)
+The compositions use 1080 × 1920 at 30 fps. Check duration, caption alignment and machine-specific paths when replacing footage.
+
+## Files and resources
+
+[edit/first.tsv](edit/first.tsv) · [public/data/episodes.json](public/data/episodes.json) · [src/index.jsx](src/index.jsx) · [src/continuity.jsx](src/continuity.jsx)
