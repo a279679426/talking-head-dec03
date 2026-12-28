@@ -19,6 +19,8 @@ Start with first and compare `first-v1` and `first-continuity`. Locate each cut 
 
 ## Usage notes
 
+Bundled src/index.jsx and its local imports into JS and CSS with esbuild, keeping third-party packages external. Original footage and final renders were not tested.
+
 The compositions use 1080 × 1920 at 30 fps. Check duration, caption alignment and machine-specific paths when replacing footage.
 
 ## Files and resources
