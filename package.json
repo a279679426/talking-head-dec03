@@ -1,0 +1,1 @@
+{"name":"talking-head-dec03","private":true,"type":"module","scripts":{"studio":"node scripts/remotion.mjs studio","render":"node scripts/remotion.mjs render"},"dependencies":{"@remotion/cli":"4.0.515","react":"19.2.3","react-dom":"19.2.3","remotion":"4.0.515"},"overrides":{"@babel/helper-globals":"7.29.7"}}

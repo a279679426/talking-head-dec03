@@ -1,0 +1,78 @@
+{
+  "first": [
+    {
+      "at": 9.69,
+      "to": 14.68,
+      "shot": "years",
+      "title": "大二到研二",
+      "layout": "overlay"
+    },
+    {
+      "at": 16.65,
+      "to": 24.7,
+      "shot": "excuses",
+      "title": "总能找到个理由",
+      "layout": "overlay"
+    }
+  ],
+  "sales": [
+    {
+      "at": 10.77,
+      "to": 18.94,
+      "shot": "org",
+      "title": "AI 架构师 · 团队分工",
+      "cameraY": -490
+    },
+    {
+      "at": 23.67,
+      "to": 28.62,
+      "shot": "products",
+      "title": "四种能卖的 AI 产品",
+      "layout": "reel"
+    },
+    {
+      "at": 31.86,
+      "to": 35.98,
+      "shot": "order",
+      "title": "口播字幕工具 · 成交示意",
+      "cameraY": -490
+    },
+    {
+      "at": 39.04,
+      "to": 44.02,
+      "shot": "steps",
+      "title": "一笔生意是怎么做成的",
+      "cameraY": -490
+    },
+    {
+      "at": 47.3,
+      "to": 53.66,
+      "shot": "path",
+      "title": "从技术到收入",
+      "cameraY": -490
+    }
+  ],
+  "claims": [
+    {
+      "at": 21.2,
+      "to": 26.52,
+      "shot": "dialog",
+      "title": "线下沙龙 · 对话示意",
+      "cameraY": -565
+    },
+    {
+      "at": 46.29,
+      "to": 66.55,
+      "shot": "audit",
+      "title": "收益截图核对 · 示意",
+      "cameraY": -565
+    },
+    {
+      "at": 73.58,
+      "to": 83.66,
+      "shot": "context",
+      "title": "同一个工具，不同的用法",
+      "cameraY": -565
+    }
+  ]
+}

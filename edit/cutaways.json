@@ -1,0 +1,241 @@
+{
+  "first": {
+    "hook": [
+      "这条口播",
+      "我拖了五年"
+    ],
+    "medias": [
+      {
+        "at": 9.6,
+        "to": 14.83,
+        "shot": "calendar",
+        "tone": "paper"
+      },
+      {
+        "at": 16.53,
+        "to": 24.57,
+        "shot": "excuses",
+        "tone": "ink"
+      },
+      {
+        "at": 25.25,
+        "to": 29.83,
+        "shot": "track",
+        "tone": "film"
+      },
+      {
+        "at": 31.93,
+        "to": 33.7,
+        "shot": "stadium",
+        "tone": "wide"
+      },
+      {
+        "at": 37.8,
+        "to": 41.0,
+        "shot": "record",
+        "tone": "paper"
+      }
+    ],
+    "punches": [
+      [
+        1.82,
+        4.8,
+        "今天必须发"
+      ],
+      [
+        14.83,
+        15.75,
+        "整整五年"
+      ],
+      [
+        43.02,
+        44.67,
+        "今天，先拍了"
+      ]
+    ]
+  },
+  "sales": {
+    "hook": [
+      "技术都会了",
+      "怎么卖出去？"
+    ],
+    "medias": [
+      {
+        "at": 2.03,
+        "to": 4.52,
+        "shot": "desk",
+        "tone": "film"
+      },
+      {
+        "at": 11.3,
+        "to": 18.95,
+        "shot": "departments",
+        "tone": "paper"
+      },
+      {
+        "at": 20.34,
+        "to": 22.13,
+        "shot": "robot",
+        "tone": "ink"
+      },
+      {
+        "at": 24.02,
+        "to": 28.06,
+        "shot": "products",
+        "tone": "ink"
+      },
+      {
+        "at": 30.4,
+        "to": 36.1,
+        "shot": "checkout",
+        "tone": "paper"
+      },
+      {
+        "at": 39.17,
+        "to": 44.02,
+        "shot": "funnel",
+        "tone": "ink"
+      },
+      {
+        "at": 44.96,
+        "to": 46.89,
+        "shot": "language",
+        "tone": "ink"
+      },
+      {
+        "at": 47.45,
+        "to": 53.55,
+        "shot": "conveyor",
+        "tone": "paper"
+      },
+      {
+        "at": 54.01,
+        "to": 60.53,
+        "shot": "questions",
+        "tone": "ink"
+      }
+    ],
+    "punches": [
+      [
+        4.52,
+        6.94,
+        "收入，只有工资"
+      ],
+      [
+        19.04,
+        20.34,
+        "两个人，八个部门"
+      ],
+      [
+        36.1,
+        38.92,
+        "做出来 → 卖出去"
+      ],
+      [
+        60.53,
+        62.14,
+        "第一批客户在哪？"
+      ]
+    ]
+  },
+  "claims": {
+    "hook": [
+      "AI 暴富课",
+      "到底在卖什么？"
+    ],
+    "medias": [
+      {
+        "at": 0.88,
+        "to": 2.77,
+        "shot": "headline",
+        "tone": "paper"
+      },
+      {
+        "at": 10.77,
+        "to": 15.83,
+        "shot": "hall",
+        "tone": "film"
+      },
+      {
+        "at": 20.72,
+        "to": 25.83,
+        "shot": "model",
+        "tone": "ink"
+      },
+      {
+        "at": 28.56,
+        "to": 31.1,
+        "shot": "tag",
+        "tone": "paper"
+      },
+      {
+        "at": 34.45,
+        "to": 41.0,
+        "shot": "prices",
+        "tone": "ink"
+      },
+      {
+        "at": 46.48,
+        "to": 58.96,
+        "shot": "audit",
+        "tone": "paper"
+      },
+      {
+        "at": 59.0,
+        "to": 65.98,
+        "shot": "factory",
+        "tone": "ink"
+      },
+      {
+        "at": 73.8,
+        "to": 78.32,
+        "shot": "target",
+        "tone": "paper"
+      },
+      {
+        "at": 78.42,
+        "to": 83.62,
+        "shot": "contexts",
+        "tone": "ink"
+      },
+      {
+        "at": 90.59,
+        "to": 95.8,
+        "shot": "scale",
+        "tone": "paper"
+      }
+    ],
+    "punches": [
+      [
+        2.78,
+        5.12,
+        "钱是从哪儿来的？"
+      ],
+      [
+        17.7,
+        20.6,
+        "对方自述"
+      ],
+      [
+        31.11,
+        33.65,
+        "先算一笔账"
+      ],
+      [
+        66.08,
+        69.66,
+        "照搬真的行吗？"
+      ],
+      [
+        86.36,
+        89.0,
+        "回到真实业务"
+      ],
+      [
+        95.81,
+        97.24,
+        "先有业务，再提效"
+      ]
+    ]
+  }
+}
