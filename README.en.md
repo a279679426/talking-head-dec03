@@ -1,6 +1,8 @@
 # Talking-Head Edits · Three Timelines
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/talking-head-dec03.html)
+
+## How do I compare three edits of the same talking-head clip on a timeline?
 
 Compare alternate cuts of three talking-head recordings. Separate edit decisions, captions and overlays to see where continuity changes.
 
